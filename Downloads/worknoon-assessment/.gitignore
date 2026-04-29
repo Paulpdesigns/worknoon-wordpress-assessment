@@ -1,0 +1,45 @@
+# WordPress core (don't commit WP core — only your custom code)
+/wordpress/wp-admin/
+/wordpress/wp-includes/
+/wordpress/wp-*.php
+/wordpress/index.php
+/wordpress/xmlrpc.php
+/wordpress/license.txt
+/wordpress/readme.html
+
+# Uploads & generated files
+/wordpress/wp-content/uploads/
+/wordpress/wp-content/cache/
+/wordpress/wp-content/upgrade/
+/wordpress/wp-content/backup-db/
+/wordpress/wp-content/advanced-cache.php
+/wordpress/wp-content/wp-cache-config.php
+
+# Environment / secrets
+.env
+.env.local
+wp-config.php
+wp-config-local.php
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node (if added later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts (if added later)
+/dist/
+/build/
+*.min.js.map
+*.min.css.map
+
+# Composer
+vendor/
+composer.lock

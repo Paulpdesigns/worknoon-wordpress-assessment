@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.worknoon.com/#website",
+      "url": "https://www.worknoon.com",
+      "name": "Worknoon",
+      "description": "WordPress Development, SEO Strategy & Scalable Web Systems",
+      "publisher": {
+        "@id": "https://www.worknoon.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.worknoon.com/?s={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.worknoon.com/#logo",
+      "url": "https://www.worknoon.com/wp-content/uploads/worknoon-logo.png",
+      "contentUrl": "https://www.worknoon.com/wp-content/uploads/worknoon-logo.png",
+      "width": 200,
+      "height": 60,
+      "caption": "Worknoon Logo"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.worknoon.com/#organization",
+      "name": "Worknoon",
+      "url": "https://www.worknoon.com",
+      "logo": {
+        "@id": "https://www.worknoon.com/#logo"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/worknoon",
+        "https://twitter.com/worknoon",
+        "https://www.facebook.com/worknoon",
+        "https://www.instagram.com/worknoon",
+        "https://github.com/worknoon",
+        "https://www.crunchbase.com/organization/worknoon",
+        "https://www.wikidata.org/wiki/Q_WORKNOON_ID"
+      ]
+    }
+  ]
+}
